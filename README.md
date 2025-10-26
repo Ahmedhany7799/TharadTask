@@ -5,10 +5,9 @@ Project Name: Flutter Authentication & Profile Management App
 The Tharad Task App allows users to seamlessly sign up, log in, and manage their profiles. With a clean and modern UI, this app provides a great user experience, whether you're logging in for the first time or updating your profile details. The app features authentication, profile management, and data caching to ensure users can access their profiles even offline.
 
 
-![Tharad Task Demo] :---(https://github.com/user-attachments/assets/4097870d-0677-49b7-9408-1c42a3b6760f)
+![Tharad Task Demo] :---
 
-
-
+https://github.com/user-attachments/assets/2eda2bac-5047-40a4-bda3-fb441d1f4af3
 ✨ Highlights
 “Streamlined login. Effortless profile management.”
 
@@ -23,9 +22,6 @@ The Tharad Task App allows users to seamlessly sign up, log in, and manage their
 🎨 Clean UI – Simple, user-friendly design with clear transitions and modern aesthetics.
 
 📁 Project Structure
-
-https://github.com/user-attachments/assets/2eda2bac-5047-40a4-bda3-fb441d1f4af3
-
 
 lib/
 ├── core/
